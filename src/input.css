@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --font-nunito: " nunito", sans-serif; 
+  --font-inter: "Inter", sans-serif; 
+    --color-csgreen: rgba(127,181,0,0.15);
+}
